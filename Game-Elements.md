@@ -14,8 +14,8 @@
 
 ### Soldier Attributes  
 The soldier will have the following attributes:  
-1. Element (from enum elements)
-1. Hit point
-1. Attack
-1. Defense  
+1. Element (from enum elements)  
+2. Hit point  
+3. Attack  
+4. Defense    
 
