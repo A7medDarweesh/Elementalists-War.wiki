@@ -5,13 +5,13 @@
 5. Add warrior selection screen
 6. Add in game (dynamic) environment based on elements.(canceled)
 
-Update  30/3/2016
+Update  30/3/2016  
     > Properly handle death of warriors (alpha release)
-damage calculation and application(alpha release)
-win/lose screen with score with replay or go to title screen option(alpha release)
-selecting user warriors on new game(beta release)
-saving/loading(beta release)
-create multiple levels for each element(beta release)
+>damage calculation and application(alpha release)
+>win/lose screen with score with replay or go to title screen option(alpha release)
+>selecting user warriors on new game(beta release)
+>saving/loading(beta release)
+>create multiple levels for each element(beta release)
 
 
 
