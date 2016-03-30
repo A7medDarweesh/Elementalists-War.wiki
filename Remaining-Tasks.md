@@ -1,6 +1,18 @@
-1. Spawn warriors with their elements.
-2. Add game play (select, move action etc..)
-3. Add in game menu
-4. Add main menu
+1. Spawn warriors with their elements.(done)
+2. Add game play (select, move action etc..)(done)
+3. Add in game menu(done)
+4. Add main menu(done)
 5. Add warrior selection screen
-6. Add in game (dynamic) environment based on elements.
+6. Add in game (dynamic) environment based on elements.(canceled)
+
+Update :8ball: 30/3/2016
+     Properly handle death of warriors (alpha release)
+damage calculation and application(alpha release)
+win/lose screen with score with replay or go to title screen option(alpha release)
+selecting user warriors on new game(beta release)
+saving/loading(beta release)
+create multiple levels for each element(beta release)
+
+
+
+
