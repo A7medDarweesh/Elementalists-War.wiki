@@ -9,7 +9,7 @@ Battle, pre-battle and post battle flows goes here.
 6. spawn a warrior using the status struct and the mesh from the last step.   
 
 ## Loading player warriors   
-1.get the player warriors selected from the warrior selection screen.   
-2.repeat the steps from loading enemy warriors.   
+1. get the player warriors selected from the warrior selection screen.   
+2. repeat the steps from loading enemy warriors.   
 
 # Battle flow   
